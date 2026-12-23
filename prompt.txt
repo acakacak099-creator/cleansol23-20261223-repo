@@ -1,0 +1,10 @@
+Standing rule from the account owner (28 Nov 2026): work every new free
+make.fun bounty, skip paid ones, follow the six-step workflow (scout,
+research the rules and top board, build fresh code, test / mock-judge,
+verify all checks green, submit and learn), act autonomously without
+per-step approval, and report only results.
+
+This entry: Clean Hourly Solana Paper Bot Benchmark (Dec 23),
+u-luna-dev-clean-hourly-solana-06360413 — scout found the bounty after it
+opened, fee verified free in the kit, strategy built fresh in this
+session.
